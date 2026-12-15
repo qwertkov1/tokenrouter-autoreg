@@ -2,6 +2,8 @@
 
 Mass account registration + free API key farm for [TokenRouter](https://www.tokenrouter.com/) — an LLM API gateway (new-api fork) with genuinely free models.
 
+> **🤖 Give this to your AI agent:** [`AGENT.md`](AGENT.md) — copy-paste instructions that let any coding agent set up and run the whole farm autonomously.
+
 ## What you get
 
 - **`deepseek/deepseek-v4.1-flash-1017-free`** — real DeepSeek V4.1-flash with reasoning, verified 200 OK, no rate limit observed (100 sequential + 20 parallel requests all passed)
